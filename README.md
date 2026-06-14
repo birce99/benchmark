@@ -1,4 +1,4 @@
-# HOMEWORK2 - Matrix Multiplication Benchmark
+#  Matrix Multiplication Benchmark
 
 This project compares matrix multiplication implementations in:
 
